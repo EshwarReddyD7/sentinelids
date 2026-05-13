@@ -1,0 +1,27 @@
+- id: 1001
+  name: SSH probe
+  proto: TCP
+  dport: 22
+  flags: S
+  technique: T1110
+  severity: medium
+- id: 1002
+  name: RDP probe
+  proto: TCP
+  dport: 3389
+  flags: S
+  technique: T1021.001
+  severity: medium
+- id: 1003
+  name: SMB probe
+  proto: TCP
+  dport: 445
+  flags: S
+  technique: T1021.002
+  severity: medium
+- id: 1004
+  name: DNS to non-standard port
+  proto: UDP
+  dport: 5353
+  technique: T1071.004
+  severity: low

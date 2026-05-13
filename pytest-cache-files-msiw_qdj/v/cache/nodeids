@@ -1,0 +1,10 @@
+[
+  "tests/test_anomaly.py::test_fitted_model_flags_outlier",
+  "tests/test_anomaly.py::test_fitted_model_marks_outlier_lower_score",
+  "tests/test_anomaly.py::test_unfitted_model_returns_default",
+  "tests/test_engine.py::test_engine_yields_signature_alert",
+  "tests/test_rules.py::test_dport_mismatch_no_match",
+  "tests/test_rules.py::test_load_default_rules",
+  "tests/test_rules.py::test_match_all_returns_multiple",
+  "tests/test_rules.py::test_ssh_probe_matches"
+]
